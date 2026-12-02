@@ -1,130 +1,129 @@
-<img width="1584" height="396" alt="Kayas Mishra GitHub Profile Banner" src="./Kayas%20Mishra%20Banner.png" />
-
-<h1 align="center">Hello 👋, This side is Kayas Mishra 🎲</h1>
-<h3 align="center">Turning caffeine into clean code & ideas into real-world solutions. 💻</h3>
-
-***
-<p>
-  <img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" align="right" width="500" alt="NUX_Octodex">
+<p align="center">
+  <img width="1584" height="396" alt="Kayas Mishra GitHub Profile Banner" src="./Kayas%20Mishra%20Banner.png" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" alt="Fire" width="50" /><img src="https://user-images.githubusercontent.com/74038190/216121964-513bdf95-3c8c-429a-82bc-7c770caca8fc.png" alt="Man Bouncing Ball Medium-Light Skin Tone" width="50" /><img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/fa83eeb9-f4e2-4d85-93f0-688af11babf8" width="50">&nbsp;<p align="left"> <img src="https://komarev.com/ghpvc/?username=kayassecret&label=Profile%20views&color=0e75b6&style=flat" alt="kayassecret" /> </p>
+<div align="center">
+  <h2>Hello 👋, This side is Kayas Mishra</h2>
+  <p><em>Turning caffeine into clean code &amp; ideas into real-world solutions.</em></p>
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=kayassecret&label=Profile%20Views&color=00D9FF&style=for-the-badge" alt="Profile Views" />
+  </p>
+</div>
 
-- 🔭 I'm currently working on **Building scalable MERN applications and real-world problem solving.🔥**
+---
 
-- 🌱 I'm currently learning **Mastering C++ and advanced DSA for production-level development. 👨🏻‍💻**
+### About Me
 
-- 👯 I'm looking to collaborate on **Impactful open-source projects that solve real-world problems. 👨🏻‍🎓**
+- 🔭 **Currently working on:** Building scalable MERN applications and real-world problem solving.
+- 🌱 **Currently learning:** Mastering C++ and advanced DSA for production-level development.
+- 👯 **Looking to collaborate on:** Impactful open-source projects that solve real-world problems.
+- 🤝 **Looking for help with:** Deepening my understanding of system design and scalable architecture.
+- 💬 **Ask me about:** C++, DSA, and Full-Stack Development (MERN Stack).
+- ⚡ **Fun fact:** I debug more than I sleep.
 
-- 🤝 I'm looking for help with **Deepening my understanding of system design and scalable architecture. 🎲**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="260" alt="NUX_Octodex" />
+</p>
 
-- 💬 Ask me about **C++, DSA & Full Stack Dev (MERN STACK) 💰**
+---
 
-- ⚡ Fun fact **I debug more than I sleep. 🤩**
+### Contact &amp; Connect
 
-📫 How to reach me :
-- LinkedIn Id -> **https://www.linkedin.com/in/kayas-mishra👨‍💻**
-- Facebook Id -> **https://www.facebook.com/kayasmishra04💕**
-- Email Id -> **kayasmishra29s@gmail.com📧**
-  
-
-***
-
-<h3 align="left">Connect with me</h3>
+- **Email:** [kayasmishra29s@gmail.com](mailto:kayasmishra29s@gmail.com)
+- **LinkedIn:** [linkedin.com/in/kayas-mishra](https://www.linkedin.com/in/kayas-mishra)
+- **Facebook:** [facebook.com/kayasmishra04](https://www.facebook.com/kayasmishra04)
 
 <p align="left">
-  <a href="https://github.com/KayasSecret" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" height="30"/>
-  </a>
-  
-  <a href="https://www.linkedin.com/in/kayas-mishra" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30"/>
-  </a>
-  
-  <a href="https://fb.com/kayasmishra04" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="30"/>
-  </a>
-  
-  <a href="https://instagram.com/kayas_mishra" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30"/>
-  </a>
-  
-  <a href="https://twitter.com/kayasmishra" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" height="30"/>
-  </a>
-  
-  <a href="https://youtube.com/@Kayasverse" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" height="30"/>
-  </a>
+  <a href="https://github.com/KayasSecret" target="_blank"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/kayas-mishra" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=3B82F6" alt="LinkedIn" /></a>
+  <a href="https://fb.com/kayasmishra04" target="_blank"><img src="https://img.shields.io/badge/Facebook-0D1117?style=for-the-badge&logo=facebook&logoColor=3B82F6" alt="Facebook" /></a>
+  <a href="https://instagram.com/kayas_mishra" target="_blank"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=8B5CF6" alt="Instagram" /></a>
+  <a href="https://twitter.com/kayasmishra" target="_blank"><img src="https://img.shields.io/badge/Twitter-0D1117?style=for-the-badge&logo=twitter&logoColor=00D9FF" alt="Twitter" /></a>
+  <a href="https://youtube.com/@Kayasverse" target="_blank"><img src="https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=3B82F6" alt="YouTube" /></a>
 </p>
 
-***
+---
 
-<h3 align="left">Languages and Tools</h3>
+### Languages &amp; Tools
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white)
+#### Programming Languages
+![C++](https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00D9FF)
+![C](https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=A8B9CC)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-000000?style=for-the-badge&logo=netlify&logoColor=00C7B7)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
+#### Frontend Development
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=3B82F6)
+![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=00D9FF)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=00D9FF)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-0D1117?style=for-the-badge&logo=bootstrap&logoColor=8B5CF6)
+![DaisyUI](https://img.shields.io/badge/DaisyUI-0D1117?style=for-the-badge&logo=daisyui&logoColor=8B5CF6)
+![EJS](https://img.shields.io/badge/EJS-0D1117?style=for-the-badge&logo=ejs&logoColor=B4CA65)
+![Vite](https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=8B5CF6)
 
-![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
-![DaisyUI](https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white)
-![EJS](https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black)
+#### Backend Development
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=node.js&logoColor=86BE00)
+![JWT](https://img.shields.io/badge/JWT-0D1117?style=for-the-badge&logo=jsonwebtokens&logoColor=00D9FF)
+![Nodemon](https://img.shields.io/badge/Nodemon-0D1117?style=for-the-badge&logo=nodemon&logoColor=BBDEAD)
+![NPM](https://img.shields.io/badge/NPM-0D1117?style=for-the-badge&logo=npm&logoColor=CB3837)
 
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![](https://img.shields.io/badge/Node.js-86BE00?style=for-the-badge&logo=node.js&logoColor=white)
-![Nodemon](https://img.shields.io/badge/Nodemon-323330?style=for-the-badge&logo=nodemon&logoColor=BBDEAD)
+#### Databases
+![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=2E7D32)
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=3B82F6)
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-2C8F89?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-4B52D9?style=for-the-badge&logo=vite&logoColor=white)
+#### Cloud &amp; Deployment
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-0D1117?style=for-the-badge&logo=googlecloud&logoColor=3B82F6)
+![Netlify](https://img.shields.io/badge/Netlify-0D1117?style=for-the-badge&logo=netlify&logoColor=00D9FF)
+![Render](https://img.shields.io/badge/Render-0D1117?style=for-the-badge&logo=render&logoColor=46E3B7)
 
-![MySQL](https://img.shields.io/badge/MySQL-2F5D82?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-2E7D32?style=for-the-badge&logo=mongodb&logoColor=white)
+#### Development Tools
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05033)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![Postman](https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37)
+![Notion](https://img.shields.io/badge/Notion-0D1117?style=for-the-badge&logo=notion&logoColor=FFFFFF)
 
-![Adobe](https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white)
-![Adobe Lightroom](https://img.shields.io/badge/AdobeLightroom-1F6FE5?style=for-the-badge&logo=adobelightroom&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/AdobePhotoshop-1F6FE5?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-009FA6?style=for-the-badge&logo=canva&logoColor=white)
+#### Design &amp; Creative Tools
+![Adobe](https://img.shields.io/badge/Adobe-0D1117?style=for-the-badge&logo=adobe&logoColor=FF0000)
+![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-0D1117?style=for-the-badge&logo=adobelightroom&logoColor=3B82F6)
+![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-0D1117?style=for-the-badge&logo=adobephotoshop&logoColor=3B82F6)
+![Canva](https://img.shields.io/badge/Canva-0D1117?style=for-the-badge&logo=canva&logoColor=00D9FF)
 
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+#### Other Interests
+![Epic Games](https://img.shields.io/badge/Epic%20Games-0D1117?style=for-the-badge&logo=epicgames&logoColor=FFFFFF)
+![Riot Games](https://img.shields.io/badge/Riot%20Games-0D1117?style=for-the-badge&logo=riotgames&logoColor=D32936)
+![Xbox](https://img.shields.io/badge/Xbox-0D1117?style=for-the-badge&logo=xbox&logoColor=107C10)
 
-![Epic Games](https://img.shields.io/badge/EpicGames-313131?style=for-the-badge&logo=epicgames&logoColor=white)
-![Riot Games](https://img.shields.io/badge/RiotGames-D32936?style=for-the-badge&logo=riotgames&logoColor=white)
-![Xbox](https://img.shields.io/badge/Xbox-107C10?style=for-the-badge&logo=xbox&logoColor=white)
-  
-***
-<h3 align="left"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="30" height="30"/> Developer Dashboard (KM)</h3>
-<p>
-  <img align="center" 
-  src="https://github-readme-streak-stats.herokuapp.com/?user=KayasSecret&theme=dark&background=000000&ring=ff0000&fire=ff6600" />
+---
+
+### Developer Dashboard
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KayasSecret&background=0D1117&border=1F2937&stroke=1F2937&ring=00D9FF&fire=3B82F6&currStreakNum=F9FAFB&sideNums=F9FAFB&currStreakLabel=00D9FF&sideLabels=9CA3AF&dates=6B7280&hide_border=false" alt="GitHub Streak Stats" />
 </p>
-<p>
-  <img "width="400" src="https://github.com/KayasSecret/KayasSecret/blob/main/animate-this-image-into-a-realistic-cinematic-vide-ezgif.com-video-to-gif-converter.gif">
+
+<br />
+
+<p align="center">
+  <img width="460" src="https://github.com/KayasSecret/KayasSecret/blob/main/animate-this-image-into-a-realistic-cinematic-vide-ezgif.com-video-to-gif-converter.gif" alt="Coding Animation" />
 </p>
 
-***
+---
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="github contribution grid snake animation"
-    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-</picture>
+### Contribution Activity
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="github contribution grid snake animation"
+      src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
+    />
+  </picture>
+</p>
