@@ -5,15 +5,19 @@
 <div align="center">
   <h2>Hello 👋, This side is Kayas Mishra</h2>
   <p><em>Turning caffeine into clean code &amp; ideas into real-world solutions.</em></p>
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=kayassecret&label=Profile%20Views&color=00D9FF&style=for-the-badge" alt="Profile Views" />
-  </p>
 </div>
 
 ---
 
 
-<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" alt="Fire" width="50" /><img src="https://user-images.githubusercontent.com/74038190/216121964-513bdf95-3c8c-429a-82bc-7c770caca8fc.png" alt="Man Bouncing Ball Medium-Light Skin Tone" width="50" /><img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/fa83eeb9-f4e2-4d85-93f0-688af11babf8" width="50">&nbsp;<p align="left"> <img src="https://komarev.com/ghpvc/?username=kayassecret&label=Profile%20views&color=0e75b6&style=flat" alt="kayassecret" /> </p>
+<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" alt="Fire" width="50" /><img src="https://user-images.githubusercontent.com/74038190/216121964-513bdf95-3c8c-429a-82bc-7c770caca8fc.png" alt="Man Bouncing Ball Medium-Light Skin Tone" width="50" /><img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/fa83eeb9-f4e2-4d85-93f0-688af11babf8" width="50">&nbsp;<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=kayassecret&label=Profile%20views&color=0e75b6&style=flat" alt="kayassecret" />
+  <img src="https://img.shields.io/badge/Total%20Projects-14-8B5CF6?style=flat&logo=github&logoColor=white" alt="Total Projects" />
+  <img src="https://img.shields.io/badge/Public%20Repos-16-06B6D4?style=flat&logo=git&logoColor=white" alt="Public Repositories" />
+  <img src="https://img.shields.io/github/stars/KayasSecret?affiliations=OWNER&style=flat&label=GitHub%20Stars&color=F59E0B&logo=github&logoColor=white" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/followers/KayasSecret?style=flat&label=Followers&color=10B981&logo=github&logoColor=white" alt="Followers" />
+  <img src="https://img.shields.io/badge/Contributions-478-F97316?style=flat&logo=githubactions&logoColor=white" alt="Contributions" />
+</p>
 
 ### About Me
 
@@ -22,7 +26,7 @@
 - 👯 **Looking to collaborate on:** Impactful open-source projects that solve real-world problems.
 - 🤝 **Looking for help with:** Deepening my understanding of system design and scalable architecture.
 - 💬 **Ask me about:** C++, DSA, and Full-Stack Development (MERN Stack).
-- ⚡ **Fun fact:** I debug more than I sleep.
+- ⚡ **Fun fact:** I turn coffee into code, bugs into lessons, and ideas into real-world applications.
 
 <p align="center">
   <img src="./gif_1.gif" width="240" height="220" alt="GIF 1" />&nbsp;&nbsp;<img src="./gif_2.gif" width="240" height="220" alt="GIF 2" />&nbsp;&nbsp;<img src="./gif_3.gif" width="240" height="220" alt="GIF 3" />
