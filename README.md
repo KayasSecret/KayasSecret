@@ -105,7 +105,7 @@
 ### Developer Dashboard
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KayasSecret&background=0D1117&border=1F2937&stroke=1F2937&ring=00D9FF&fire=3B82F6&currStreakNum=F9FAFB&sideNums=F9FAFB&currStreakLabel=00D9FF&sideLabels=9CA3AF&dates=6B7280&hide_border=false" alt="GitHub Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KayasSecret&background=0D1117&border=1F2937&stroke=1F2937&ring=00D9FF&fire=3B82F6&currStreakNum=F9FAFB&sideNums=F9FAFB&currStreakLabel=00D9FF&sideLabels=9CA3AF&dates=6B7280&hide_border=false" height="195" alt="GitHub Streak Stats" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="./gif_4.gif" height="195" alt="Developer Animation" />
 </p>
 
 ---
